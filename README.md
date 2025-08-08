@@ -18,4 +18,4 @@ A simple clone of the Amazon homepage built using HTML and CSS. This project is 
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
+   git clone https://github.com/Hikmah04525/amazonclone.git
